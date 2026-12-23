@@ -1,0 +1,6 @@
+.DS_Store
+.openai/
+**/__pycache__/
+*.pyc
+model-training/.venv/
+model-training/runs/
